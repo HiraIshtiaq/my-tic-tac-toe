@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+
+}
+
+body {
+  background-color: rgb(160, 239, 239);
+  text-align: center;
+  
+}
+
+.container {
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.game {
+  height: 350px;
+  width: 350px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5vmin;
+}
+
+.box {
+  height: 100px;
+  width: 100px;
+  border-radius: 1rem;
+  border-color:rgb(198, 245, 178);
+  box-shadow: 0 0 1rem rgb(31, 31, 130);
+  font-size: 8vmin;
+  color:rgb(0, 0, 0);
+  background-color: aquamarine;
+}
+#reset-btn
+{
+  padding: 0.5rem;
+  font-size: 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgb(97, 218, 243);
+  color: rgb(7, 7, 7);
+  border-radius: 0.5rem;
+  border-color: rgb(105, 157, 157);
+}
+#new-btn {
+  padding: 1rem;
+  font-size: 1.25rem;
+  background-color: #74d5ed;
+  color: #000000;
+  border-radius: 1rem;
+  border: none;
+}
+
+#msg {
+  color: #0918bc;
+  font-size: 5vmin;
+}
+
+.msg-container {
+  height: 100vmin;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.hide {
+  display: none;
+}
+
+#name-input-container {
+  text-align: center;
+  margin-top: 50px;
+  
+}
+#name-input-container input {
+  padding: 20px;
+  margin: 20px;
+  font-size: 1rem;
+  border-radius: 10px;
+}
+
+#start-game-btn {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #000000;
+  border-radius: 0.5rem;
+  border: white;
+  cursor: pointer;
+  color: white;
+}
+#turn-display {
+  font-size: 1.5rem;
+  margin: 20px;
+  color: white;
+  background-color: black;
+}
